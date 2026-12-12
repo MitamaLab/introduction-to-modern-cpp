@@ -549,14 +549,14 @@ six = ">=1.5"
 
 [[package]]
 name = "python-markdown-math"
-version = "0.9"
+version = "0.10"
 description = "Math extension for Python-Markdown"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "python_markdown_math-0.9-py3-none-any.whl", hash = "sha256:ac9932df517a5c0f6d01c56e7a44d065eca4a420893ac45f7a6937c67cb41e86"},
-    {file = "python_markdown_math-0.9.tar.gz", hash = "sha256:567395553dc4941e79b3789a1096dcabb3fda9539d150d558ef3507948b264a3"},
+    {file = "python_markdown_math-0.10-py3-none-any.whl", hash = "sha256:c8a3591682ab413fd744fd22e5314d4bd454af3ddece0e0d517d94e487986876"},
+    {file = "python_markdown_math-0.10.tar.gz", hash = "sha256:6b0f541510c55a6671a664c413c0236cd8c0ae18831da4a6251de9f0ec87a5f1"},
 ]
 
 [package.dependencies]
@@ -857,4 +857,4 @@ bracex = ">=2.1.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13"
-content-hash = "c9b3fa4db6fb187accd3fcfcf4ba1625b98fca3313972b3f6762163ed1a38e01"
+content-hash = "2039fabe47159437453227a9e021c0a5a6c8bef9884bd42e0f67a594e717ca92"
